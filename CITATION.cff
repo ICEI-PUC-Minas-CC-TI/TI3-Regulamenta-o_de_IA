@@ -1,31 +1,25 @@
-cff-version: 1.0.1
-message: Please cite this software using these metadata.
-title: 
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+type: software
+title: A importância da regulamentação do uso de Inteligência Artificial
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names:
-  - name-suffix: Professor
+  - family-names: Ferreira
+    given-names: Pedro Augusto Niess
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
-  - name-suffix: Professor
+  - family-names: Cortez
+    given-names: Breno Moreira
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
+  - family-names: Pereira
+    given-names: João Pedro Santos
+    affiliation: PUC Minas
+  - family-names: Gouvêa Júnior
+    given-names: Maury Meirelles
+    affiliation: PUC Minas
 keywords:
-  - 
-  - 
-repository-code: 
+  - IA
+  - Direitos
+  - Regulamentações
+repository-code: https://github.com/ICEI-PUC-Minas-CC-TI/TI3-Regulamenta-o_de_IA
 license: CC-BY-4.0
 version: 1.0.0
-date-released: 2022-07-14
+date-released: 2026-12-07
