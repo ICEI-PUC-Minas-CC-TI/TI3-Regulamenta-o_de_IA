@@ -1,3 +1,2 @@
 # Diretório para os vídeos
-
-Faça upload de todos os vídeos produzidos na disciplinas.
+link para o vídeo: [https://youtu.be/hLhNWaiTeOc](https://youtu.be/hLhNWaiTeOc)
