@@ -1,19 +1,29 @@
-# Nome do projeto
+# A importância da regulamentação do uso de Inteligência Artificial
 
-Escreva um ou dois  parágrafo resumindo o objetivo do seu projeto.
+Este projeto discute a importância de regulamentar o uso de Inteligência Artificial (IA), com foco na proteção de direitos, como privacidade, transparência, não discriminação e responsabilidade pelo uso dessas tecnologias.
+
+O trabalho reúne pesquisa e análise sobre os riscos e benefícios da IA e sobre a necessidade de marcos legais e éticos que orientem seu desenvolvimento e aplicação de forma segura e responsável.
 
 ## Alunos integrantes da equipe
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
+* Pedro Augusto Niess Ferreira
+* Breno Moreira Cortez
 
 ## Professores responsáveis
 
-* Nome do professor 1
-* Nome do professor 2
-* Nome do professor 3
-* Nome do professor 3
+* Daniel de Oliveira Capanema
+* João Pedro Santos Pereira
+* Luís Fabrício Wanderley Góes
+* Maury Meirelles Gouvêa Júnior
 
 ## Instruções de Replicação/Reprodução
 
-Apresentar instruções de como o trabalho pode ser replicado/reproduzido quando for o caso.
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/ICEI-PUC-Minas-CC-TI/TI3-Regulamenta-o_de_IA.git
+   ```
+2. Acesse a pasta do projeto:
+   ```bash
+   cd TI3-Regulamenta-o_de_IA
+   ```
+3. Consulte os documentos e materiais disponíveis nas pastas do repositório.
